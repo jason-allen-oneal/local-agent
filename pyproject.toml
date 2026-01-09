@@ -1,0 +1,13 @@
+[project]
+name = "local-agent"
+version = "0.1.0"
+description = "Standalone local agent orchestrator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.0.0",
+  "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+local-agent = "local_agent.cli:main"

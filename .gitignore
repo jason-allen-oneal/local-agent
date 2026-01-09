@@ -1,0 +1,102 @@
+# =========================
+# Python bytecode / cache
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Virtual environments
+# =========================
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+virtualenv/
+pip-wheel-metadata/
+
+# =========================
+# Packaging / build output
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+MANIFEST
+
+# =========================
+# Installer logs
+# =========================
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# Unit test / coverage
+# =========================
+htmlcov/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# =========================
+# Type checking
+# =========================
+.mypy_cache/
+.pytype/
+.pyre/
+
+# =========================
+# Logs / runtime files
+# =========================
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDEs / editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Security / secrets
+# =========================
+*.key
+*.pem
+*.crt
+secrets.*
+credentials.*
+.env.local
+
+# =========================
+# Local config overrides
+# =========================
+config.local.py
+settings.local.py
